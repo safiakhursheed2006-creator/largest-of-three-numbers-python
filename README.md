@@ -1,2 +1,12 @@
-# largest-of-three-numbers-python
-A simple python program to find the largest of three numbers
+
+# Largest of Three Numbers
+
+This is a simple Python program that finds the largest of three numbers.
+
+## Features
+- Takes three numbers as input
+- Compares the numbers
+- Displays the largest number
+
+## Language
+- Python
